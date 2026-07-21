@@ -40,6 +40,19 @@ I'm a software engineer with **8+ years of experience** building scalable web ap
 
 ## 🛠️ Tech Stack
 
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white)
+
 **Languages:** PHP · TypeScript/JavaScript · SQL · Bash
 **Backend:** Laravel (7 → 12) · Node.js · REST APIs · Livewire · Redis · Laravel Horizon
 **Frontend:** Vue.js · Vuetify · Tailwind CSS · Alpine.js
@@ -58,7 +71,9 @@ I'm a software engineer with **8+ years of experience** building scalable web ap
 - 📧 Email: [awais.jameel@ymail.com](mailto:awais.jameel@ymail.com)
 - 💼 GitHub: [github.com/awaisjameel](https://github.com/awaisjameel)
 
----
+## 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=awaisjameel&show_icons=true&theme=default)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=awaisjameel&layout=compact)
+<p>
+  <img src="https://github-readme-stats.vercel.app/api?username=awaisjameel&show_icons=true&theme=default&cache_seconds=86400" alt="GitHub Stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=awaisjameel&layout=compact&cache_seconds=86400" alt="Top Languages" height="165" />
+</p>
