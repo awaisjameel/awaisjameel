@@ -1,79 +1,206 @@
-# Hi, I'm Awais Jameel 👋
+<h1 align="center">Awais Jameel</h1>
 
-**Senior Full-Stack Engineer · Laravel Specialist · Open-Source Author**
+<p align="center">
+  <strong>Senior Full-Stack Engineer | Software Architect | Technical Lead</strong>
+</p>
 
-I'm a software engineer with **8+ years of experience** building scalable web applications, APIs, and developer tooling. My core strength is the **Laravel / PHP ecosystem**, complemented by **Vue.js, Node.js/TypeScript**, and solid **DevOps & automation** skills. I love turning repetitive, error-prone problems into clean, reusable open-source packages.
+<p align="center">
+  I design, build, and improve production software where complex workflows,<br />
+  third-party integrations, performance, and reliability matter.
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/awaisjameel"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/awaisjameel"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://packagist.org/packages/awaisjameel/"><img src="https://img.shields.io/badge/Packagist-Packages-F28D1A?style=flat-square&logo=packagist&logoColor=white" alt="Packagist" /></a>
+  <a href="mailto:awais.jameel@ymail.com"><img src="https://img.shields.io/badge/Email-Let's_talk-334155?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
 ---
 
-## 🚀 What I Do
+## The short version
 
-- **Backend Architecture** — Production-grade Laravel apps & API-first design, with a focus on security, type safety, and modern best practices
-- **Full-Stack Development** — Laravel + Vue.js (incl. Vuetify), TALL stack (Tailwind, Alpine.js, Laravel, Livewire), eCommerce platforms
-- **Developer Tooling & Packages** — I build and publish reusable Laravel/Node packages that solve real-world integration pain points
-- **Third-Party Integrations** — Payments (Stripe), messaging (Twilio, Telnyx), CRM (Zoho), identity verification (DiDiT)
-- **DevOps & Automation** — Bash scripting, deployment automation, cPanel/shared-hosting deployment tooling, backup systems
-- **Team Leadership** — Experience leading development teams and managing projects end-to-end
+I am a hands-on engineering lead who has been building production software since **2016**. My core stack is **Laravel/PHP, Vue/Nuxt, TypeScript, MySQL, and Redis**, but the value I bring is broader than framework knowledge:
 
-## 📦 Open-Source Work
+- I turn ambiguous business processes into clear, maintainable system designs.
+- I make unreliable external APIs behave like dependable internal capabilities.
+- I improve slow, fragile, or difficult-to-change applications without stopping product delivery.
+- I connect backend, frontend, data, infrastructure, and delivery decisions instead of optimizing them in isolation.
+- I create standards, tests, automation, and documentation that help an engineering team move faster safely.
 
-### Laravel Packages
-| Package | Description |
+I am most useful when the problem is larger than a ticket and smaller than a rewrite: a platform has grown complicated, integrations keep failing, releases feel risky, performance is affecting users, or the team needs a technical direction it can actually implement.
+
+## Selected evidence
+
+| Signal | Evidence |
 |---|---|
-| [laravel-starter-kit](https://github.com/awaisjameel/laravel-starter-kit) | Laravel skeleton focused on **security and type safety** |
-| [laravel-api-starter-kit](https://github.com/awaisjameel/laravel-api-starter-kit) | API-only Laravel 12 starter kit following modern best practices |
-| [laravel-ecommerce-starter-kit](https://github.com/awaisjameel/laravel-ecommerce-starter-kit) | Comprehensive eCommerce starter for Laravel/Vue developers |
-| [laravel-cpanel-hosting](https://github.com/awaisjameel/laravel-cpanel-hosting) | Painless, production-ready Laravel deployment on cPanel/shared hosting |
-| [texto](https://github.com/awaisjameel/texto) | Unified SMS/MMS messaging via Twilio or Telnyx |
-| [didit-laravel-client](https://github.com/awaisjameel/didit-laravel-client) | DiDiT identity-verification client — auth, sessions, PDF reports, webhooks |
-| [Base64FileHandler](https://github.com/awaisjameel/Base64FileHandler) | Handle & store base64-encoded files in Laravel |
-| [MimeTypes](https://github.com/awaisjameel/MimeTypes) | Dynamic MIME type fetching and resolution |
-| [laravel-address-parser](https://github.com/awaisjameel/laravel-address-parser) | Parse US addresses into structured components |
-| [Laravel-Project-Backup-Command](https://github.com/awaisjameel/Laravel-Project-Backup-Command) | Artisan command to create/restore full project backups |
+| Production experience | Building and operating commercial software since **2016** |
+| Product scale | Engineered SaaS workflows used by **1,100+ organizations/agencies** |
+| Performance | Reduced a critical multi-provider response path from **8-10 seconds to under 1 second** |
+| Integration depth | Designed systems spanning **20+ external carrier/program integrations**, plus payments, messaging, identity, CRM, commerce, and cloud services |
+| Technical leadership | Led and mentored teams of **4+ engineers** while remaining hands-on in architecture and implementation |
+| Open source | Maintains **6 Packagist packages and 2 npm packages**, with **2,250+ cumulative Composer installs** |
+| Long-term ownership | Maintained and modernized production platforms across several framework and infrastructure generations |
 
-### Node.js / TypeScript
-- [didit-node-client](https://github.com/awaisjameel/didit-node-client) — TypeScript client library for the DiDiT verification API
-- [video-to-thumbnail](https://github.com/awaisjameel/video-to-thumbnail) — JavaScript video thumbnail generation
+> Most of my professional work is proprietary and lives in company organizations, so my public contribution graph shows only part of the engineering work behind these outcomes.
 
-### Automation & Tooling
-- [automation-scripts](https://github.com/awaisjameel/automation-scripts) & [Bash-Scripts](https://github.com/awaisjameel/Bash-Scripts) — Shell scripts for workflow and server automation
+## What I can own
 
-## 🛠️ Tech Stack
+### 1. Architecture for complex SaaS products
 
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white)
+I can take a system from business rules and failure scenarios to a maintainable implementation model.
 
-**Languages:** PHP · TypeScript/JavaScript · SQL · Bash
-**Backend:** Laravel (7 → 12) · Node.js · REST APIs · Livewire · Redis · Laravel Horizon
-**Frontend:** Vue.js · Vuetify · Tailwind CSS · Alpine.js
-**Integrations:** Stripe · Twilio · Telnyx · Zoho CRM · DiDiT
-**DevOps:** Linux · Bash · CI/CD · cPanel/shared-hosting deployment · Docker
+- Multi-tenant architecture and tenant-scoped data access
+- Modular monoliths and domain-oriented code organization
+- API-first and event-driven workflows
+- Schema-driven applications and configurable business processes
+- Authentication, authorization, RBAC, policies, and data isolation
+- Backend-owned DTO, route, action, and realtime contracts
+- Incremental modernization without an unnecessary rewrite
 
-## 💼 Professional Highlights
+My goal is not architecture for its own sake. The design should make the next feature easier, make ownership obvious, and prevent business rules from being duplicated across controllers, jobs, and UI code.
 
-- Led teams and managed projects as **Team Lead / Project Manager**, delivering robust, high-quality web applications
-- Built and maintained **large-scale, revenue-generating products** for clients including enterprise-level companies
-- Deep experience with **payment systems (Stripe)** and background-job optimization at scale
-- Explored **fintech & blockchain** — flash loans, arbitrage strategies, and algorithmic trading bots (freqtrade)
+### 2. Integration engineering
 
-## 📫 Connect With Me
+External providers are rarely consistent. I design the boundary so the rest of the product does not inherit their instability.
 
-- 📧 Email: [awais.jameel@ymail.com](mailto:awais.jameel@ymail.com)
-- 💼 GitHub: [github.com/awaisjameel](https://github.com/awaisjameel)
+- Explicit provider contracts and adapters
+- OAuth2, API keys, signed webhooks, and token lifecycle handling
+- Canonical request, response, status, and error models
+- Inbound callbacks, polling fallbacks, and asynchronous processing
+- Idempotency, retry/backoff, timeouts, and graceful degradation
+- Audit trails and observability for external calls
+- API integration when available; browser automation when no reliable API exists
 
-## 📊 GitHub Stats
+I have applied these patterns across insurance carriers, messaging providers, identity verification, payments, subscriptions, CRM, Shopify/fulfillment, property data, maps, and document services.
 
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=awaisjameel&show_icons=true&theme=default&cache_seconds=86400" alt="GitHub Stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=awaisjameel&layout=compact&cache_seconds=86400" alt="Top Languages" height="165" />
-</p>
+### 3. Performance and reliability
+
+I approach performance as a system problem: measure the path, identify unnecessary or repeated work, then change execution and data flow.
+
+- Redis caching with deliberate ownership and invalidation
+- Parallel and batched external requests
+- Queues, scheduled jobs, events, and priority workers
+- Query and data-access optimization
+- Realtime progress and result delivery
+- Rate limiting, provider fallbacks, and failure recovery
+- Structured logging and operational diagnostics
+
+The objective is not just a faster benchmark. It is a product that remains responsive when a dependency is slow, unavailable, or returning unexpected data.
+
+### 4. Full-stack product delivery
+
+I can own a feature across its complete path rather than handing problems between layers.
+
+- Laravel services, APIs, queues, policies, jobs, and data models
+- Vue 2/3, Nuxt 2/3, Inertia.js, TypeScript, and Pinia
+- Dynamic forms, complex tables, dashboards, reporting, and realtime interfaces
+- Tailwind CSS, Nuxt UI, Vuetify, and component-based design systems
+- Backend/frontend type generation to reduce contract drift
+- Responsive, accessible, and maintainable product interfaces
+
+I am backend- and architecture-leaning, but comfortable making the frontend, data, and delivery changes required to finish the outcome.
+
+### 5. Safe delivery and modernization
+
+I treat deployment and rollback as part of application design.
+
+- Reproducible dependency locks and automated quality gates
+- PHPUnit/Pest/Vitest, static analysis, linting, and generated-contract checks
+- Dependency review, CodeQL, SARIF, checksums, and SBOM generation
+- Immutable release artifacts promoted across environments
+- Atomic staging releases and production blue/green deployment
+- Health verification, traffic switching, draining, and rollback
+- Expand/contract database migrations compatible with older releases
+- Linux, Docker, Nginx, Apache, PM2, AWS, and CI/CD automation
+
+This lets a team ship more confidently because a release is repeatable, observable, and recoverable.
+
+### 6. Technical leadership that stays close to the code
+
+I lead by making good engineering easier to repeat.
+
+- Translate incomplete requirements into technical decisions and delivery stages
+- Break large changes into reviewable, reversible increments
+- Review code for correctness, security, maintainability, and system impact
+- Establish conventions, reference implementations, and ownership boundaries
+- Mentor developers through code review and architectural reasoning
+- Coordinate backend, frontend, QA, product, and infrastructure concerns
+- Document the system so knowledge does not remain in one person's head
+
+I am comfortable making architectural decisions, but I prefer decisions that can be explained, tested, and changed when new evidence appears.
+
+## Problems I am particularly well suited to solve
+
+- A Laravel/Vue platform has grown large and difficult to change.
+- Several vendor integrations behave differently and leak complexity into product code.
+- A critical user flow is slow because it depends on multiple APIs or expensive data work.
+- Queues, callbacks, retries, and webhooks are unreliable or hard to diagnose.
+- Tenant authorization and data boundaries need to be made explicit.
+- Frontend and backend contracts drift and repeatedly cause regressions.
+- Deployments require manual steps, environment-specific builds, or risky rollback.
+- The team ships features but lacks shared architecture, tests, review standards, or technical documentation.
+- A product needs a hands-on lead who can define direction and implement the difficult parts.
+
+## Engineering depth
+
+| Area | Production capabilities |
+|---|---|
+| Backend | PHP, Laravel, Node.js, TypeScript, REST, SOAP, GraphQL, queues, events, WebSockets |
+| Frontend | Vue 2/3, Nuxt 2/3, Inertia.js, Pinia, Tailwind CSS, Nuxt UI, Vuetify |
+| Data | MySQL, Redis, MongoDB, SQLite, caching, migrations, query optimization |
+| Architecture | Multi-tenancy, modular systems, provider abstractions, typed contracts, schema-driven workflows |
+| Reliability | Idempotency, retries, timeouts, callbacks, fallbacks, rate limiting, audit trails, observability |
+| Delivery | AWS, Docker, Linux, Nginx, Apache, PM2, Bash, GitHub Actions, blue/green releases, rollback |
+| Quality | PHPUnit, Pest, Vitest, PHPStan/Larastan, Rector, Pint, ESLint, CodeQL, code review |
+| Applied AI | Python, FastAPI, TensorFlow service integration, model APIs, versioning, batching, fault isolation |
+
+## How I make engineering decisions
+
+1. **Start with the business invariant.** Understand what must always remain true before designing classes or tables.
+2. **Model failure as a normal state.** External services time out, callbacks repeat, and partial data happens.
+3. **Keep unstable details behind stable boundaries.** Product code should depend on capabilities, not vendor quirks.
+4. **Prefer observable workflows.** Important state changes and integration calls should be explainable after the fact.
+5. **Automate repeatable judgment.** Types, tests, static analysis, generated contracts, and CI should catch predictable mistakes.
+6. **Optimize for the next engineer.** Clear ownership and conventions are more valuable than clever abstractions.
+7. **Make change reversible.** Small increments, compatible migrations, immutable releases, and rollback reduce delivery risk.
+
+## What an employer or team can expect from me
+
+- **Ownership:** I follow a problem through architecture, implementation, review, deployment, and production behavior.
+- **Judgment:** I distinguish necessary complexity from accidental complexity and avoid rewrites without a business case.
+- **Communication:** I explain tradeoffs in terms product owners, engineers, and operations teams can evaluate.
+- **Pragmatism:** I use modern patterns where they create leverage, while respecting constraints in long-lived systems.
+- **Quality:** I care about security, tests, failure modes, type safety, compatibility, and maintainable boundaries.
+- **Team impact:** I leave behind clearer code, stronger delivery automation, better documentation, and engineers with more context.
+
+## Open-source engineering signal
+
+My public packages are a smaller, reusable expression of the same engineering concerns I handle in production: provider abstractions, secure webhooks, typed data, file validation, framework compatibility, testing, CI, and deployment constraints.
+
+- **[Packagist namespace](https://packagist.org/packages/awaisjameel/):** six maintained PHP/Laravel packages with 2,250+ cumulative installs
+- **[npm profile](https://www.npmjs.com/~awaisjameel):** TypeScript/Node SDK and media-processing tooling
+- **[GitHub](https://github.com/awaisjameel):** Laravel foundations, integrations, packages, and automation
+
+## Career foundation
+
+- **Senior Full-Stack Engineer / Technical Lead, NBTHub** - 2019 to present
+- **Full-Stack Developer, FASCO Group** - 2016 to 2019
+- **Master of Computer Science, Superior University, Lahore** - 2017 to 2019
+
+## Roles where I create the most value
+
+- Senior or Staff Full-Stack Engineer
+- Lead Backend Engineer / Laravel Architect
+- Technical Lead for a SaaS or integration platform
+- InsurTech platform engineer or architect
+- Senior engineer modernizing a long-lived product
+- Hands-on engineering lead for a team moving from fast growth to sustainable delivery
+
+---
+
+### If the difficult part is the system, not the syntax, I can help.
+
+I am interested in teams building serious SaaS products, especially where integrations, workflow complexity, performance, reliability, and long-term maintainability are central to the product.
+
+**[LinkedIn](https://www.linkedin.com/in/awaisjameel) | [GitHub](https://github.com/awaisjameel) | [Packagist](https://packagist.org/packages/awaisjameel/) | [Email](mailto:awais.jameel@ymail.com)**
