@@ -1,7 +1,7 @@
 <h1 align="center">Awais Jameel</h1>
 
 <p align="center">
-  <strong>Senior Full-Stack Engineer | Software Architect | Technical Lead</strong>
+  <strong>Senior Full-Stack Engineer · Software Architect · Open-Source Maintainer</strong>
 </p>
 
 <p align="center">
@@ -12,7 +12,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/awaisjameel"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/awaisjameel"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://packagist.org/packages/awaisjameel/"><img src="https://img.shields.io/badge/Packagist-Packages-F28D1A?style=flat-square&logo=packagist&logoColor=white" alt="Packagist" /></a>
+  <a href="https://packagist.org/users/awaisjameel/"><img src="https://img.shields.io/badge/Packagist-Packages-F28D1A?style=flat-square&logo=packagist&logoColor=white" alt="Packagist" /></a>
   <a href="mailto:awais.jameel@ymail.com"><img src="https://img.shields.io/badge/Email-Let's_talk-334155?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
@@ -20,7 +20,7 @@
 
 ## The short version
 
-I am a hands-on engineering lead who has been building production software since **2016**. My core stack is **Laravel/PHP, Vue/Nuxt, TypeScript, MySQL, and Redis**, but the value I bring is broader than framework knowledge:
+I am a senior full-stack engineer, software architect, and open-source maintainer who has been building production software since **2016**. My core stack is **Laravel/PHP, Vue/Nuxt, TypeScript, MySQL, and Redis**, but the value I bring is broader than framework knowledge:
 
 - I turn ambiguous business processes into clear, maintainable system designs.
 - I make unreliable external APIs behave like dependable internal capabilities.
@@ -39,8 +39,11 @@ I am most useful when the problem is larger than a ticket and smaller than a rew
 | Performance | Reduced a critical multi-provider response path from **8-10 seconds to under 1 second** |
 | Integration depth | Designed systems spanning **20+ external carrier/program integrations**, plus payments, messaging, identity, CRM, commerce, and cloud services |
 | Technical leadership | Led and mentored teams of **4+ engineers** while remaining hands-on in architecture and implementation |
-| Open source | Maintains **6 Packagist packages and 2 npm packages**, with **2,250+ cumulative Composer installs** |
+| Open source | Maintains **6 Packagist packages and 2 npm packages**, with **4,400+ cumulative Composer installs** and **2,100+ npm downloads** |
 | Long-term ownership | Maintained and modernized production platforms across several framework and infrastructure generations |
+| Flagship work | Primary contributor to RocketMGA and the RocketFlood agent portal since 2020; lead architect of One Pro Suite |
+
+Figures as of October 2026; scale and performance outcomes are from production work on proprietary platforms.
 
 > Most of my professional work is proprietary and lives in company organizations, so my public contribution graph shows only part of the engineering work behind these outcomes.
 
@@ -178,15 +181,17 @@ I am comfortable making architectural decisions, but I prefer decisions that can
 
 My public packages are a smaller, reusable expression of the same engineering concerns I handle in production: provider abstractions, secure webhooks, typed data, file validation, framework compatibility, testing, CI, and deployment constraints.
 
-- **[Packagist namespace](https://packagist.org/packages/awaisjameel/):** six maintained PHP/Laravel packages with 2,250+ cumulative installs
+- **[Packagist namespace](https://packagist.org/users/awaisjameel/):** six maintained PHP/Laravel packages with 4,400+ cumulative installs
 - **[npm profile](https://www.npmjs.com/~awaisjameel):** TypeScript/Node SDK and media-processing tooling
-- **[GitHub](https://github.com/awaisjameel):** Laravel foundations, integrations, packages, and automation
+- **[GitHub](https://github.com/awaisjameel):** Laravel foundations, integrations, packages, automation, and [Lumen](https://github.com/awaisjameel/lumen), an on-device AI desktop gallery in Go
 
 ## Career foundation
 
-- **Senior Full-Stack Engineer / Technical Lead, NBTHub** - 2019 to present
-- **Full-Stack Developer, FASCO Group** - 2016 to 2019
-- **Master of Computer Science, Superior University, Lahore** - 2017 to 2019
+- **Senior Full-Stack Engineer / Software Architect, NBTHub** - December 2019 to present. Earlier roles: Full-Stack Developer (Dec 2019), Senior Full-Stack Developer (Jun 2021), Senior Full-Stack Developer / Team Lead (Jan 2023), Senior Team Lead / System Architect (Aug 2024).
+- **Senior Full-Stack Developer, MenScript (freelance)** - October 2022 to present; project contributions from October 2021.
+- **Insurance Express** - CRM/AMS client engagement delivered through NBTHub, May 2023 to October 2024.
+- **Full-Stack Developer, FASCO Group** - November 2016 to October 2019
+- **Master of Computer Science, The Superior University, Lahore** - 2017 to 2019
 
 ## Roles where I create the most value
 
@@ -203,4 +208,4 @@ My public packages are a smaller, reusable expression of the same engineering co
 
 I am interested in teams building serious SaaS products, especially where integrations, workflow complexity, performance, reliability, and long-term maintainability are central to the product.
 
-**[LinkedIn](https://www.linkedin.com/in/awaisjameel) | [GitHub](https://github.com/awaisjameel) | [Packagist](https://packagist.org/packages/awaisjameel/) | [Email](mailto:awais.jameel@ymail.com)**
+**[LinkedIn](https://www.linkedin.com/in/awaisjameel) | [GitHub](https://github.com/awaisjameel) | [Packagist](https://packagist.org/users/awaisjameel/) | [Email](mailto:awais.jameel@ymail.com)**
