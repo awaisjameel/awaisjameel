@@ -36,7 +36,7 @@ I am most useful when the problem is larger than a ticket and smaller than a rew
 |---|---|
 | Production experience | Building and operating commercial software since **2016** |
 | Product scale | Engineered SaaS workflows used by **1,100+ organizations/agencies** |
-| Performance | Reduced a critical multi-provider response path from **8-10 seconds to under 1 second** |
+| Performance | Cut quoting from **30 minutes by hand for one carrier to 30 seconds across 20+ carrier programs** |
 | Integration depth | Designed systems spanning **20+ external carrier/program integrations**, plus payments, messaging, identity, CRM, commerce, and cloud services |
 | Technical leadership | Led and mentored teams of **4+ engineers** while remaining hands-on in architecture and implementation |
 | Open source | Maintains **6 Packagist packages and 2 npm packages**, with **4,400+ cumulative Composer installs** and **2,100+ npm downloads** |
