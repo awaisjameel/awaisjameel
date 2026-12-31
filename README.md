@@ -1,9 +1,3 @@
-<h1 align="center">Awais Jameel</h1>
-
-<p align="center">
-  <strong>Senior Full-Stack Engineer · Software Architect · Open-Source Maintainer</strong>
-</p>
-
 <table>
   <tr>
     <td width="450" valign="top">
